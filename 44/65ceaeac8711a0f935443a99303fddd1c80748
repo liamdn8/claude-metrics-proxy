@@ -1,0 +1,26 @@
+codex_adapter.py
+  h_067a40da71e7ae 1-183
+export_data.py
+  h_067a40da71e7ae 1-164
+main.py
+  h_067a40da71e7ae 1-120
+llm_proxy.py
+  h_067a40da71e7ae 1-385
+.gitignore
+  h_067a40da71e7ae 1
+read_requests.py
+  h_067a40da71e7ae 1-1018
+claude_collector.py
+  h_067a40da71e7ae 1-184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4465ceaeac8711a0f935443a99303fddd1c80748",
+  "prompts": {},
+  "humans": {
+    "h_067a40da71e7ae": {
+      "author": "liamdn <lamdn98@gmail.com>"
+    }
+  }
+}
